@@ -4,7 +4,7 @@ set -e
 DIR="$(cd "$(dirname "$0")" && pwd)"
 cd "$DIR"
 
-APP_NAME="小光标"
+APP_NAME="豆包听写"
 EXECUTABLE="XiaoGuangBiao"
 BUNDLE="${APP_NAME}.app"
 

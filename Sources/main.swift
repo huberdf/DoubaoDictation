@@ -21,7 +21,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         // 状态栏图标
         statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
         if let btn = statusItem.button {
-            btn.image = NSImage(systemSymbolName: "mic.circle.fill", accessibilityDescription: "小光标")
+            btn.image = NSImage(systemSymbolName: "mic.circle.fill", accessibilityDescription: "豆包听写")
             btn.target = self
             btn.action = #selector(statusBarClicked(_:))
             btn.sendAction(on: [.leftMouseUp, .rightMouseUp])
@@ -84,7 +84,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         let menu = NSMenu()
         menu.addItem(NSMenuItem(title: "显示/隐藏", action: #selector(togglePanel), keyEquivalent: ""))
         menu.addItem(.separator())
-        menu.addItem(NSMenuItem(title: "退出小光标", action: #selector(quitApp), keyEquivalent: "q"))
+        menu.addItem(NSMenuItem(title: "退出豆包听写", action: #selector(quitApp), keyEquivalent: "q"))
         statusItem.menu = menu
         statusItem.button?.performClick(nil)
         statusItem.menu = nil
